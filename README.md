@@ -6,6 +6,7 @@
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
+
 A full-stack web application that helps leisure travellers choose **when to visit 15 major European cities**. It puts the three machine-learning models from COS30049 Assignment 2 (regression, classification and clustering) behind a **FastAPI** server. A **React** website, with **D3.js** charts and a D3 map, shows the predictions, ten years of historical weather and live conditions from Open-Meteo.
 
 **Team:** Phyo Khant Kyaw, Bryan Mok Heng Yao, Jonathan Too Kim Ghee and Aydan Pan Jien-Yeo.
