@@ -1,5 +1,11 @@
 # EuroCast
-
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3.js&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 A full-stack web application that helps leisure travellers choose **when to visit 15 major European cities**. It puts the three machine-learning models from COS30049 Assignment 2 (regression, classification and clustering) behind a **FastAPI** server. A **React** website, with **D3.js** charts and a D3 map, shows the predictions, ten years of historical weather and live conditions from Open-Meteo.
 
 **Team:** Phyo Khant Kyaw, Bryan Mok Heng Yao, Jonathan Too Kim Ghee and Aydan Pan Jien-Yeo.
@@ -53,6 +59,19 @@ The site has four pages, all reachable from the top navigation:
 | Front end | React 18, Vite 5, Axios, D3.js 7 (the only visualisation library) |
 | Back end | FastAPI, Uvicorn, Pydantic, pandas, NumPy, scikit-learn, joblib, httpx |
 | Data | ERA5-Land (2016–2025) monthly features and saved models from Assignment 2; Open-Meteo for live weather |
+
+---
+
+## My Contributions
+
+My primary focus was frontend-backend integration, RESTful API communication and application reliability.
+
+- Integrated the React frontend with the FastAPI backend using Axios.
+- Handled API communication for weather predictions, historical climate data and input validation.
+- Configured Vite proxy routing to facilitate frontend-backend communication.
+- Implemented user-friendly error handling for API timeouts, server connectivity issues and invalid inputs.
+- Tested and demonstrated REST API endpoints using Swagger UI.
+- Contributed to integrating machine learning predictions into the application's user-facing workflow.
 
 ---
 
