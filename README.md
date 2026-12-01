@@ -177,7 +177,7 @@ VITE_PROXY_TARGET=http://127.0.0.1:9000          # proxy /api somewhere else
 
 ### AI model configuration
 
-The dataset and the three saved models are **already included** in `backend/data` and `backend/models`, so no extra step is needed. If the models are retrained in Assignment 2, copy the new files over the old ones **with the same names**. To check that the models are being used, call `POST /api/predictions` and look for `"model_status": "loaded"`. If a model file is missing, the API keeps running in a clearly labelled fallback mode (`"models_not_loaded"`), which is only meant for development.
+The full application requires the historical climate dataset (`backend/data/city_monthly_features.csv`) and the three trained models (`backend/models/regression_model.joblib`, `backend/models/classification_model.joblib`, and `backend/models/clustering_model.joblib`). Check that these four files are present after cloning. If any are missing, obtain the original project artifacts and place them at the specified paths before running the application. The dataset is required for historical climate data and predictions. If the models are retrained in Assignment 2, copy the new files over the old ones **with the same names**. To check that the models are being used, call `POST /api/predictions` and look for `"model_status": "loaded"`. If a model file is missing, the API keeps running in a clearly labelled fallback mode (`"models_not_loaded"`), which is only meant for development.
 
 ---
 

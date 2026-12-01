@@ -13,6 +13,10 @@ venv/
 # Model and data files (copied locally from Assignment 2)
 backend/models/*.joblib
 backend/data/*.csv
+!backend/models/classification_model.joblib
+!backend/models/clustering_model.joblib
+!backend/models/regression_model.joblib
+!backend/data/city_monthly_features.csv
 
 # Editor / OS
 .vscode/

@@ -3,5 +3,9 @@ __pycache__/
 .venv/
 models/*.joblib
 data/*.csv
+!models/classification_model.joblib
+!models/clustering_model.joblib
+!models/regression_model.joblib
+!data/city_monthly_features.csv
 !models/.gitkeep
 !data/.gitkeep
